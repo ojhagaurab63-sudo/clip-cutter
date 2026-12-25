@@ -1,0 +1,6 @@
+{
+  "name": "SliceFrame",
+  "description": "Free unlimited browser-based video clipper that splits long videos into 30-second clips for Reels, Shorts, and TikTok with zero uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
